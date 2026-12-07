@@ -1,0 +1,8 @@
+project: savantenvs/strfry
+target: strfry-import-fried
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/strfry-import-fried/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/out/strfry_driver fried @@
+    timeout: 30

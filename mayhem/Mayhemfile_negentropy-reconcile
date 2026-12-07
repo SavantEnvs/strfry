@@ -1,0 +1,8 @@
+project: savantenvs/strfry
+target: negentropy-reconcile
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/negentropy-reconcile/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/out/fuzz_negentropy
+    libfuzzer: true

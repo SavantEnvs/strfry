@@ -1,0 +1,8 @@
+project: savantenvs/strfry
+target: strfry-relay
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/strfry-relay/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/out/strfry_driver relay @@
+    timeout: 30
